@@ -1,0 +1,71 @@
+# ----------------------------------
+# Python
+# ----------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# ----------------------------------
+# Python tooling / testing
+# ----------------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# ----------------------------------
+# Jupyter / notebooks (future-proofing)
+# ----------------------------------
+.ipynb_checkpoints/
+
+# ----------------------------------
+# Pandas / data outputs
+# ----------------------------------
+*.csv
+*.tsv
+*.parquet
+*.feather
+
+# Keep data folder but ignore generated files
+data/*
+!data/README.md
+
+# ----------------------------------
+# OS / editor noise
+# ----------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+
+# JetBrains / PyCharm
+.idea/
+
+# ----------------------------------
+# Logs / temp files
+# ----------------------------------
+*.log
+*.tmp
+*.swp
+*.bak
+
+# ----------------------------------
+# Build / distribution (if added later)
+# ----------------------------------
+build/
+dist/
+``
