@@ -8,6 +8,8 @@ This project simulates a **Land Quota Per American (LQPA)** system in which:
 - Property value above that entitlement is progressively taxed
 - Property value below it becomes a refundable tax rebate (UBI-like)
 
+see [notebook](notebook) for additional details
+
 ## Key Concepts
 
 - **LQPA Area** = Total US land / total citizens
